@@ -119,3 +119,8 @@ See [DEVELOPMENT.md](docs/DEVELOPMENT.md) and [QUALITY_STRATEGY.md](docs/QUALITY
 ## License
 
 No license has been selected yet. Until a license is added, do not assume this repository grants permission to reuse, distribute, or modify its contents.
+## AI implementation handoff
+
+- [AI Studio Build Guide](AI_STUDIO_BUILD_GUIDE.md) — mandatory product, engineering, security, UX, and repository instructions for the implementation agent.
+- [AI Studio Execution Workflow](docs/AI_STUDIO_EXECUTION_WORKFLOW.md) — repository import, audit, phased implementation, GitHub sync, preview, and verification procedure.
+- [Authoritative Reference Library](docs/REFERENCE_STANDARDS.md) — official standards and vendor documentation for security, APIs, accessibility, observability, containers, and delivery.
