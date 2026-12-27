@@ -49,6 +49,10 @@ SYSTEMOPTIMA aims to provide one engineering workspace for:
 |---|---|
 | [Product vision](docs/PRODUCT_VISION.md) | Product scope, users, value proposition, and principles |
 | [Functional scope](docs/FUNCTIONAL_SCOPE.md) | Capability catalogue and boundaries |
+| [Domain model](docs/DOMAIN_MODEL.md) | Core entities, relationships, and tenant boundaries |
+| [API design](docs/API_DESIGN.md) | Resource conventions and proposed API contracts |
+| [Scoring and prioritization](docs/SCORING_AND_PRIORITIZATION.md) | Explainable scorecards and finding priority |
+| [Integrations](docs/INTEGRATIONS.md) | Provider lifecycle, scopes, and integration security |
 | [System architecture](docs/ARCHITECTURE.md) | Proposed components, trust boundaries, and data flow |
 | [Assessment model](docs/ASSESSMENT_MODEL.md) | Evidence, coverage, findings, confidence, and scoring |
 | [Security requirements](docs/SECURITY.md) | Threat model and mandatory security controls |
@@ -58,6 +62,8 @@ SYSTEMOPTIMA aims to provide one engineering workspace for:
 | [Delivery roadmap](docs/ROADMAP.md) | Phased implementation and exit criteria |
 | [Development guide](docs/DEVELOPMENT.md) | Engineering workflow and local development expectations |
 | [Quality strategy](docs/QUALITY_STRATEGY.md) | Test strategy and release gates |
+| [Operations](docs/OPERATIONS.md) | Deployment, observability, backup, and incident readiness |
+| [Release checklist](docs/RELEASE_CHECKLIST.md) | Evidence-based production release gate |
 | [Architecture decisions](docs/adr/README.md) | Decision record index and process |
 | [Glossary](docs/GLOSSARY.md) | Shared technical terminology |
 
